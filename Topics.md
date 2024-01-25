@@ -10,7 +10,7 @@ It is not generally recommended to change the Level setting.  The Topic duration
 
 ## Duplicating
 
-Moodle v4.2 adds an option to duplicate topics.  There are several issues with this (see https://tracker.moodle.org/browse/MDL-78080).
+Moodle v4.2 adds an option to duplicate topics.  There are several issues with this (see [MDL-78080](https://tracker.moodle.org/browse/MDL-78080)).
 
 ## Hiding/Showing
 
