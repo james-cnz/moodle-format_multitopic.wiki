@@ -24,10 +24,6 @@ The _Move to previous page_ / _Move to next page_ options can be used to move to
 
 This may be relevant if an unexpected image appears in the topic summary.  See Section Image under Pages--the same applies here.
 
-## Bulk Editing
-
-Moodle v4.2 adds an option to bulk edit topics and activities.  There is an issue with this that means the _Select all_ box isn't ticked when all sections are selected  (see [MDL-78095](https://tracker.moodle.org/browse/MDL-78095)).
-
 ## Back to Course Link
 
 From within resources and activities, a link is provided to return to the topic that contains it.  If Moodle would normally have displayed links to the next and previous activities, these will be hidden.
