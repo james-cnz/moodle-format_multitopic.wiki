@@ -2,6 +2,14 @@ Most Moodle course formats either display all topics on one page, or one topic p
 
 This document applies to the Multitopic format v3.0 and later.  It is intended for teachers and administrators.  It is divided into four sections, covering issues related to the Multitopic plugin as a whole, and Multitopic courses, pages, and topics.  It assumes the reader is familiar with Moodle and the Topics/Custom sections format, and mainly focuses on things particular to the Multitopic format.
 
+## Links
+
+* [Home page](https://moodle.org/plugins/format_multitopic)
+* [Documentation](https://github.com/james-cnz/moodle-format_multitopic/wiki)
+* [Source control](https://github.com/james-cnz/moodle-format_multitopic)
+* [Bug tracker](https://github.com/james-cnz/moodle-format_multitopic/issues)
+* [Discussion](https://moodle.org/mod/forum/discuss.php?d=394619)
+
 ## Acknowledgements
 
 The Multitopic format is based on ideas from several other course formats, and notably includes code copied from:
